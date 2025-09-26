@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>escuchARTE - Psicología para Adolescentes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f7f9;
+      color: #333;
+    }
+    header {
+      background-color: #6a9fb5;
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+    }
+    nav {
+      background-color: #497e92;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: black;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 40px 20px; }
+    .services, .testimonials, .workshops, .risk-workshop {
+      background-color: #e0ecf1;
+      padding: 30px;
+      margin: 20px auto;
+      border-radius: 10px;
+      max-width: 1000px;
+    }
+    footer {
+      background-color: #6a9fb5;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .social {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .social a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      margin: 0 10px;
+    }
+    .social a:hover { text-decoration: underline; }
+
+    /* Carrusel */
+    .carousel {
+      position: relative;
+      max-width: 1000px;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+    .carousel img {
+      width: 100%;
+      display: none;
+    }
+    .carousel img.active { display: block; }
+
+    /* Tarjetas de talleres */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .contact-form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .contact-form button {
+      background: #6a9fb5;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .contact-form button:hover { background: #497e92; }
+
+    /* Taller: estructura */
+    .module {
+      background: white;
+      padding: 18px;
+      border-radius: 8px;
+      margin: 12px 0;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width:700px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      nav a { display: inline-block; margin: 8px 6px; }
+    }
+    .note {
+      background: #fff3cd;
+      padding: 12px;
+      border-radius: 6px;
+      margin: 12px 0;
+      border: 1px solid #f0d7a0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>escuchARTE</h1>
+  <p>Espacio de psicología para adolescentes</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#talleres">Talleres</a>
+  <a href="#taller_riesgo">Taller: Riesgo Psicosocial</a>
+  <a href="#testimonios">Testimonios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+  <h2>Bienvenidos a escuchARTE</h2>
+  <p>Un espacio creado para acompañar a adolescentes en sus procesos emocionales, brindando orientación psicológica profesional, cercana y segura.</p>
+
+  <!-- Carrusel -->
+  <div class="carousel">
+    <img src="https://picsum.photos/1000/350?random=1" class="active" alt="Acompañamiento emocional">
+    <img src="https://picsum.photos/1000/350?random=2" alt="Sesiones de apoyo">
+    <img src="https://picsum.photos/1000/350?random=3" alt="Bienestar y autoestima">
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <h2>Nuestros Servicios</h2>
+  <ul>
+    <li>Terapia individual para adolescentes</li>
+    <li>Orientación familiar</li>
+    <li>Grupos de apoyo emocional</li>
+    <li>Talleres de autoestima y manejo de emociones</li>
+  </ul>
+</section>
+
+<section class="workshops" id="talleres">
+  <h2>Talleres de Psicología</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://picsum.photos/300/200?random=4" alt="Autoestima">
+      <h3>Autoestima</h3>
+      <p>Aprende a valorarte, reconocer tus fortalezas y construir seguridad emocional.</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/300/200?random=5" alt="Manejo del estrés">
+      <h3>Manejo del Estrés</h3>
+      <p>Descubre técnicas sencillas para reducir la ansiedad y el cansancio emocional.</p>
+    </div>
+    <div class="card">
+      <img src="https://picsum.photos/300/200?random=6" alt="Comunicación asertiva">
+      <h3>Comunicación Asertiva</h3>
+      <p>Aprende a expresar lo que sientes con respeto y claridad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NUEVA SECCIÓN: Taller de Riesgo Psicosocial -->
+<section class="risk-workshop" id="taller_riesgo">
+  <h2>Taller: Prevención y Abordaje del Riesgo Psicosocial</h2>
+  <p>Este taller está diseñado para identificar, prevenir y atender situaciones de <strong>bullying</strong>, <strong>depresión</strong>, <strong>ansiedad</strong> y otros factores de riesgo psicosocial en adolescentes. Combina actividades participativas, psicoeducación y rutas de derivación.</p>
+
+  <div class="module">
+    <h3>Objetivos</h3>
+    <ul>
+      <li>Reconocer signos y efectos del bullying, la depresión y la ansiedad en adolescentes.</li>
+      <li>Brindar herramientas prácticas para afrontamiento y apoyo entre pares.</li>
+      <li>Generar rutas claras de derivación y acción para casos de riesgo.</li>
+      <li>Promover un clima escolar y familiar seguro y respetuoso.</li>
+    </ul>
+  </div>
+
+  <div class="module">
+    <h3>Público objetivo</h3>
+    <p>Adolescentes de 12 a 17 años, docentes y cuidadores. Ideal para grupos escolares o comunitarios (máx. 25 adolescentes por taller para favorecer la participación).</p>
+  </div>
+
+  <div class="module grid-2">
+    <div>
+      <h3>Duración y modalidad</h3>
+      <p>Formato sugerido: 4 sesiones de 90 minutos (puede adaptarse a jornadas intensivas de 1 día o sesiones semanales).</p>
+      <ol>
+        <li>Sesión 1: Psicoeducación — ¿qué es el bullying y sus efectos?</li>
+        <li>Sesión 2: Depresión y ansiedad — señales, mitos y realidades.</li>
+        <li>Sesión 3: Estrategias prácticas — habilidades de afrontamiento y autocuidado.</li>
+        <li>Sesión 4: Prevención y rutas de apoyo — plan de acción y compromiso grupal.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Materiales</h3>
+      <ul>
+        <li>Hojas y lápices / marcadores y cartulinas.</li>
+        <li>Fichas con casos breves para role-play.</li>
+        <li>Presentación en PowerPoint o impresos con señales de alarma y recursos.</li>
+        <li>Formato de consentimiento informado para padres/cuidadores (si aplica).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="module">
+    <h3>Sesión - Guía rápida</h3>
+
+    <h4>Sesión 1 (90 min) — Bullying</h4>
+    <ul>
+      <li><strong>Inicio (10 min):</strong> Presentación del taller, normas de respeto y confidencialidad.</li>
+      <li><strong>Pausa psicoeducativa (20 min):</strong> ¿Qué es bullying? Tipos (físico, verbal, social, ciberbullying) y consecuencias.</li>
+      <li><strong>Dinámica (30 min):</strong> Role play en grupos de 4 con casos preparados; intercambio de percepciones.</li>
+      <li><strong>Cierre (30 min):</strong> Construcción colectiva de una "Guía de acciones" para víctimas, testigos y agresores (qué hacer en el momento y a quién acudir).</li>
+    </ul>
+
+    <h4>Sesión 2 (90 min) — Depresión y Ansiedad</h4>
+    <ul>
+      <li><strong>Inicio (10 min):</strong> Registro de ánimos (escala simple: 1 a 5).</li>
+      <li><strong>Charla (25 min):</strong> Señales de depresión y ansiedad, desmitificación y cuándo buscar ayuda profesional.</li>
+      <li><strong>Actividad (30 min):</strong> Taller de identificación de pensamientos automáticos negativos y reestructuración breve en parejas.</li>
+      <li><strong>Cierre (25 min):</strong> Técnicas básicas de autocuidado y respiración + lista de recursos locales y escolares.</li>
+    </ul>
+
+    <h4>Sesión 3 (90 min) — Habilidades y Apoyo entre Pares</h4>
+    <ul>
+      <li>Entrenamiento en comunicación asertiva y empatía.</li>
+      <li>Dinámicas de apoyo entre pares y señales para alertar a un adulto de confianza.</li>
+      <li>Plan personal de autocuidado (hoja para llevar a casa).</li>
+    </ul>
+
+    <h4>Sesión 4 (90 min) — Prevención y Rutas</h4>
+    <ul>
+      <li>Protocolos escolares/familiares: pasos concretos ante un caso de bullying o riesgo de autolesión.</li>
+      <li>Simulacro de derivación: identificar acuerdo entre escuela, familia y servicios de salud mental.</li>
+      <li>Evaluación final y compromiso grupal (contrato de convivencia).</li>
+    </ul>
+  </div>
+
+  <div class="module">
+    <h3>Actividades destacadas</h3>
+    <ul>
+      <li><strong>Role-play:</strong> prácticas de respuesta (testigo, víctima, agresor, adulto interviniente).</li>
+      <li><strong>Mapa de apoyo:</strong> identificación en el entorno de personas/espacios seguros.</li>
+      <li><strong>Diario de bienestar:</strong> práctica diaria de 1 semana con registro de ánimo y una acción de autocuidado.</li>
+      <li><strong>Campaña visual:</strong> crear afiches para el colegio que promuevan respeto y denuncia segura.</li>
+    </ul>
+  </div>
+
+  <div class="module">
+    <h3>Evaluación</h3>
+    <p>Pre y post test breve (evaluación de conocimientos y de sensación de autoeficacia para actuar). Observación cualitativa de la participación y una encuesta de satisfacción para jóvenes y docentes.</p>
+  </div>
+
+  <div class="module">
+    <h3>Guía para el facilitador</h3>
+    <ul>
+      <li>Preferible equipo de 2 facilitadores: 1 psicólogo/a y 1 trabajador/a social o docente capacitado.</li>
+      <li>Revisar previamente políticas institucionales y coordinar con dirección/psicólogo escolar.</li>
+      <li>Contar con consentimiento de padres si se trabajarán temas sensibles y con posibilidad de entrevistas individuales posteriores.</li>
+      <li>Respetar la confidencialidad, salvo en casos de riesgo inminente (autolesión, abuso), donde se activan las rutas de protección.</li>
+    </ul>
+  </div>
+
+  <div class="module note">
+    <strong>Rutas de apoyo y medidas frente a riesgo grave:</strong>
+    <p>Si un/a adolescente muestra señales de riesgo serio (habla de autolesión, ideación suicida, abuso) se debe: </p>
+    <ol>
+      <li>Detener la dinámica con calma y llevar la persona a un espacio privado y seguro.</li>
+      <li>Contactar de inmediato al responsable escolar y a la familia (según protocolo de consentimiento informado).</li>
+      <li>Derivar a servicios de salud mental (psicólogo/a clínico/a, EPS o servicio de urgencias) según disponibilidad local.</li>
+      <li>En situaciones de emergencia, acudir a servicios de urgencias o marcar el número de emergencias local.</li>
+    </ol>
+    <p><em>Nota:</em> adapta y agrega números de teléfono locales (líneas de atención en tu ciudad o país) y los contactos institucionales de la escuela o centro donde se realiza el taller.</p>
+  </div>
+
+  <div class="module">
+    <h3>Documentos y formatos sugeridos (adjuntar impresos)</h3>
+    <ul>
+      <li>Consentimiento informado para padres/tutores.</li>
+      <li>Ficha de detección rápida (señales de alerta).</li>
+      <li>Registro de derivación y seguimiento (para uso del equipo psicosocial).</li>
+    </ul>
+  </div>
+
+  <div class="module">
+    <h3>Resultados esperados</h3>
+    <ul>
+      <li>Reducción de conductas de acoso reportadas y mayor uso de rutas de denuncia.</li>
+      <li>Mejor identificación temprana de síntomas depresivos y de ansiedad.</li>
+      <li>Aumento de la percepción de apoyo entre pares y adultos de la comunidad educativa.</li>
+    </ul>
+  </div>
+
+  <div class="module">
+    <h3>Cómo adaptar el taller</h3>
+    <p>Este diseño es modular: puede aplicarse en 2 horas intensivas (resumiendo dinámicas), en 4 sesiones semanales, o como un ciclo de charlas para docentes y padres. Si deseas, puedo adaptarlo a un formato de una sola jornada o convertirlo en material imprimible (guía PDF) listo para entregar a la institución.</p>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonios">
+  <h2>Testimonios</h2>
+  <blockquote>“Gracias a escuchARTE encontré un espacio donde podía hablar sin miedo y aprender a confiar en mí.”</blockquote>
+  <blockquote>“Las actividades en grupo me ayudaron a sentirme acompañada y entendida.”</blockquote>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <div class="contact-form">
+    <form action="mailto:misionescucharte@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+      <input type="email" name="email" placeholder="Tu correo" required>
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </div>
+  <p style="text-align:center; margin-top:15px;">
+    📧 misionescucharte@gmail.com <br>
+    📱 +57 311 593 5270 <br>
+    📍 Cra13 #4b 35, Soacha, Cundinamarca
+  </p>
+</section>
+
+<div class="social">
+  <h2>Síguenos en redes</h2>
+  <a href="https://www.instagram.com/misionescucharte_" target="_blank">Instagram</a>
+  <a href="https://facebook.com" target="_blank">Facebook</a>
+  <a href="https://x.com" target="_blank">X/Twitter</a>
+</div>
+
+<footer>
+  <p>&copy; 2025 escuchARTE - Todos los derechos reservados</p>
+</footer>
+
+<script>
+  // Carrusel automático
+  let index = 0;
+  const slides = document.querySelectorAll('.carousel img');
+  setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+  }, 4000);
+</script>
+
+</body>
+</html>
+
+
